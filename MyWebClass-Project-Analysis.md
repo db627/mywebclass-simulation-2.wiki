@@ -53,19 +53,19 @@ Fibonacci Sequence: 8
 Fibonacci Sequence: 8
 
 ##### User Story 3: 
-As a website owner, I want to make my website accessible to all people.
-Acceptance Criteria: The website template must implement some type of internationalization as well as accessibility features. This can include alt text on images and links, and when clicking tab on the keyboard different sections should highlight.
-Fibonacci Sequence: 5
+* As a website owner, I want to make my website accessible to all people.
+* Acceptance Criteria: The website template must implement some type of internationalization as well as accessibility features. This can include alt text on images and links, and when clicking tab on the keyboard different sections should highlight.
+* Fibonacci Sequence: 5
 
 ##### User Story 4: 
-As a website owner, I want to make my website internationalized.
-Acceptance Criteria: The website template must be able to translate when needed so non english speakers would be able to understand it. The website must adapt to changes in text size. 
-Fibonacci Sequence: 3
+* As a website owner, I want to make my website internationalized.
+* Acceptance Criteria: The website template must be able to translate when needed so non english speakers would be able to understand it. The website must adapt to changes in text size. 
+* Fibonacci Sequence: 3
 
 ##### User Story 5: 
-As a website owner, I want my website to be responsive to all screens. 
-Acceptance Criteria: The website needs to adjust to any screen size when used on mobile devices or web browsers. 
-Fibonacci Sequence: 8
+* As a website owner, I want my website to be responsive to all screens. 
+* Acceptance Criteria: The website needs to adjust to any screen size when used on mobile devices or web browsers. 
+* Fibonacci Sequence: 8
 
 
 ## Initiative: Basic Project Documentation and Project Management
@@ -98,6 +98,12 @@ Fibonacci Sequence: 8
 * As a project manager, I want to define the project scope, goals, objectives, and deliverables so that I can communicate them clearly to stakeholders and team members.
 * Acceptance Criteria:The project scope is clearly defined and documented, including the boundaries and constraints of the project. The goals, objectives, and deliverables of the project are clearly identified and documented, including how they will be measured and evaluated.
 
+##### User Story 3: 
+* As a business analyst, I want to make documentation that show that my project complies with different technical standards.
+* Acceptance Criteria: Create documentation about the project development process, CI/CD, team management, and project management.
+* Fibonacci Sequence: 5
+
+
 ## Initiative 3: DevOps
 ### Description:This initiative focuses on setting up an efficient DevOps process that supports the development of the MyWebClass.org website. The initiative involves selecting and implementing the appropriate DevOps tools and practices, such as version control, continuous integration/continuous deployment (CI/CD), and automated testing.
 * Goals: Establish an efficient development pipeline that automates the software delivery process, from code commit to deployment. Define a release management process that ensures the quality and stability of the product before release. Set up a monitoring and logging system that provides insights into the performance and usage of the website. Define a disaster recovery plan that ensures the continuity of the project in the event of a catastrophic failure.
@@ -126,3 +132,7 @@ Fibonacci Sequence: 8
 ##### User Story 2:
 * As a software developer, I want to integrate version control into the development process to enable collaboration and enable the use of automated testing and CI/CD.
 * Acceptance Criteria: A version control system is identified and set up for the project. All developers are trained on how to use the version control system effectively, and all code changes are tracked and stored in the system.
+##### User Story 3:
+* As a DevOps engineer I want to implement unit tests on my site.
+* Acceptance Criteria: The website needs to have automated testing with playwright that test different components of the website.
+* Fibonacci Sequence: 21

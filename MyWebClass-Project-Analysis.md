@@ -27,33 +27,57 @@ Initiative: MyWebClass.org base website template with all technical and legal re
 
 Description:
 This initiative focuses on developing a website template that meets all technical and legal requirements to use Google Analytics and can be appropriately listed in search engines by implementing basic on-page SEO requirements.
+
 Goals: Develop a website template that meets all technical and legal requirements to use Google Analytics and can be appropriately listed in search engines by implementing basic on-page SEO requirements. Test the website template thoroughly to ensure it meets the defined requirements and is user-friendly. Launch the initial 0.1.0 release of the website template and continue to iterate based on user feedback and data insights gathered through Google Analytics.
+
 Scope: The scope of this initiative includes developing a website template that meets all technical and legal requirements to use Google Analytics, implementing basic on-page SEO requirements, testing the website template, and launching the initial 0.1.0 release.
+
 Outcomes: The expected outcomes of this initiative are a website template that meets all technical and legal requirements to use Google Analytics, is appropriately listed in search engines, is user-friendly, and can be iterated based on user feedback and data insights gathered through Google Analytics.
+
 Deliverables: The deliverables of this initiative include a website template that meets all technical and legal requirements to use Google Analytics, is appropriately listed in search engines, and implements basic on-page SEO requirements. Additionally, this initiative will also deliver thorough testing of the website template and the initial launch of the 0.1.0 release.
+
 Milestones: Develop a website template that meets technical and legal requirements and implements basic on-page SEO requirements - 2 weeks Test the website template thoroughly - 1 week Launch the initial 0.1.0 release of the website template - 1 week
+
 Constraints: The website template must adhere to legal and technical requirements to use Google Analytics and be listed in search engines. The website template must be user-friendly and easy to navigate. The website template must be developed within the allocated timeline.
+
 Assumptions: The necessary legal and technical requirements to use Google Analytics and be listed in search engines will not change during the development process. Users will provide feedback that is valuable for improving the website template. The website template will not require major changes after the initial launch.
+
 Risks: Technical issues may arise during the development or launch process. User feedback may not provide enough insight to improve the website template. The project timeline may be impacted by unforeseen circumstances.
+
 Dependencies: Basic Project Documentation and Project Management initiative must be completed to define the requirements for the website template. DevOps initiative must be completed to ensure efficient development, testing, and deployment of the website template.
+
 Team: Dennis and Paul
+
 Epic: MyWebClass.org Base Website Template with Google Analytics Integration and On-Page SEO Optimization
+
 Description: This epic aims to develop a website template that meets all technical and legal requirements to use Google Analytics and can be appropriately listed in search engines by implementing basic on-page SEO requirements. The focus is on creating a user-friendly website template that can be iterated based on user feedback and data insights gathered through Google Analytics.
+
 Goals: Develop a website template that meets all technical and legal requirements to use Google Analytics and can be appropriately listed in search engines by implementing basic on-page SEO requirements. Test the website template thoroughly to ensure it meets the defined requirements and is user-friendly. Launch the initial 0.1.0 release of the website template and continue to iterate based on user feedback and data insights gathered through Google Analytics.
-User Stories: As a website owner, I want to have a website template that meets all technical and legal requirements to use Google Analytics, so that I can track my website's performance. As a website owner, I want to have a website template that implements basic on-page SEO requirements, so that my website can be appropriately listed in search engines.
+
+User Stories: 
+As a website owner, I want to have a website template that meets all technical and legal requirements to use Google Analytics, so that I can track my website's performance. 
+As a website owner, I want to have a website template that implements basic on-page SEO requirements, so that my website can be appropriately listed in search engines.
+
 Dependencies: Basic Project Documentation and Project Management initiative must be completed to define the requirements for the website template. DevOps initiative must be completed to ensure efficient development, testing, and deployment of the website template.
-Risks: Technical issues may arise during the development or launch process. Mitigation: Ensure thorough testing and have a contingency plan in place for any issues that arise. User feedback may not provide enough insight to improve the website template. Mitigation: Conduct thorough testing and solicit feedback from multiple sources. The project timeline may be impacted by unforeseen circumstances. Mitigation: Regularly monitor progress and adjust the timeline as needed.
+
+Risks: Technical issues may arise during the development or launch process. 
+Mitigation: Ensure thorough testing and have a contingency plan in place for any issues that arise. User feedback may not provide enough insight to improve the website template. 
+Mitigation: Conduct thorough testing and solicit feedback from multiple sources. The project timeline may be impacted by unforeseen circumstances. Mitigation: Regularly monitor progress and adjust the timeline as needed.
 Estimated Effort: 12 weeks
+
 Business Value: The website template will provide website owners with a user-friendly, compliant, and optimized website, increasing their online presence and potential for business growth.
+
 Priority: High. The website template is an essential component of the MyWebClass.org initiative, and its timely delivery is crucial for the success of the overall project.
+
 User Story 1:
 As a website owner, I want to have a website template that implements basic on-page SEO requirements, so that my website can be appropriately listed in search engines.
+
 Acceptance Criteria: The website template must include relevant metadata such as title tags, description tags, and header tags that are optimized for the target keywords. The website template must have proper URL structure and canonical tags that follow SEO best practices to ensure appropriate listing in search engines.
+
 User Story 2:
 As a website owner, I want to have a website template that meets all technical and legal requirements to use Google Analytics, so that I can track my website's performance.
+
 Acceptance Criteria: The website template must implement Google Analytics tracking code that is properly configured and validated. The website template must comply with all relevant legal and technical requirements, including data privacy and security regulations, to use Google Analytics.
-
-
 
 Initiative: Basic Project Documentation and Project Management
 Description:

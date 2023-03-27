@@ -45,10 +45,28 @@
 ##### User Story 1:
 * As a website owner, I want to have a website template that implements basic on-page SEO requirements, so that my website can be appropriately listed in search engines.
 * Acceptance Criteria: The website template must include relevant metadata such as title tags, description tags, and header tags that are optimized for the target keywords. The website template must have proper URL structure and canonical tags that follow SEO best practices to ensure appropriate listing in search engines.
+Fibonacci Sequence: 8
 
 ##### User Story 2:
 * As a website owner, I want to have a website template that meets all technical and legal requirements to use Google Analytics, so that I can track my website's performance.
 * Acceptance Criteria: The website template must implement Google Analytics tracking code that is properly configured and validated. The website template must comply with all relevant legal and technical requirements, including data privacy and security regulations, to use Google Analytics.
+Fibonacci Sequence: 8
+
+##### User Story 3: 
+As a website owner, I want to make my website accessible to all people.
+Acceptance Criteria: The website template must implement some type of internationalization as well as accessibility features. This can include alt text on images and links, and when clicking tab on the keyboard different sections should highlight.
+Fibonacci Sequence: 5
+
+##### User Story 4: 
+As a website owner, I want to make my website internationalized.
+Acceptance Criteria: The website template must be able to translate when needed so non english speakers would be able to understand it. The website must adapt to changes in text size. 
+Fibonacci Sequence: 3
+
+##### User Story 5: 
+As a website owner, I want my website to be responsive to all screens. 
+Acceptance Criteria: The website needs to adjust to any screen size when used on mobile devices or web browsers. 
+Fibonacci Sequence: 8
+
 
 ## Initiative: Basic Project Documentation and Project Management
 ### Description:This initiative focuses on the creation of a comprehensive project plan that includes the project scope, goals, objectives, and deliverables. It also defines the roles and responsibilities of the team members and establishes a risk management plan to identify and mitigate potential risks.
